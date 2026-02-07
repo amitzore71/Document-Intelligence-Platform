@@ -1,0 +1,8 @@
+[project]
+name = "enterprise-doc-intel-api"
+version = "0.1.0"
+description = "FastAPI backend for GCP-first enterprise RAG and extraction platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["app"]
